@@ -1,0 +1,12 @@
+streamlit
+Pillow
+PyPDF2
+pdf2image
+rapidfuzz
+xgboost
+pandas
+numpy
+plotly
+prophet
+scikit-learn
+python-dotenv
